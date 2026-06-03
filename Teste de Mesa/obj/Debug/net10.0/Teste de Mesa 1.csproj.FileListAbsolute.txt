@@ -1,0 +1,4 @@
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa 1.AssemblyInfoInputs.cache
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa 1.AssemblyInfo.cs
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa 1.csproj.CoreCompileInputs.cache

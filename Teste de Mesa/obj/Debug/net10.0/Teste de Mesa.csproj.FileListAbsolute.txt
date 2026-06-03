@@ -1,0 +1,14 @@
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\bin\Debug\net10.0\Teste de Mesa.exe
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\bin\Debug\net10.0\Teste de Mesa.deps.json
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\bin\Debug\net10.0\Teste de Mesa.runtimeconfig.json
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\bin\Debug\net10.0\Teste de Mesa.dll
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\bin\Debug\net10.0\Teste de Mesa.pdb
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa.AssemblyInfoInputs.cache
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa.AssemblyInfo.cs
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa.csproj.CoreCompileInputs.cache
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa.dll
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\refint\Teste de Mesa.dll
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa.pdb
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\Teste de Mesa.genruntimeconfig.cache
+C:\Users\samuelcarvalho\source\repos\Teste de Mesa\Teste de Mesa\obj\Debug\net10.0\ref\Teste de Mesa.dll
